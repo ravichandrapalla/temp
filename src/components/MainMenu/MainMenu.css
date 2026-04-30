@@ -1,0 +1,94 @@
+.menu-container {
+  width: 120px;
+  background-color: #f0f0f0;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  overflow-y: auto; /* Make it scrollable if needed */
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #ddd;
+}
+
+.menu-item.active {
+  background-color: #bbb;
+  font-weight: bold;
+}
+
+.tree-view {
+  padding: 20px;
+}
+
+.tree {
+  padding-left: 20px;
+}
+
+.node {
+  cursor: default;
+  font-weight: bold;
+}
+
+.tree ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tree li {
+  padding: 5px 0;
+  position: relative;
+}
+
+.tree li::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 5px;
+  border-left: 1px solid #ccc;
+  height: calc(100% + 10px);
+}
+
+.tree li ul {
+  margin-top: 5px;
+}
+
+.menu-container {
+  width: 200px;
+  background-color: #f0f0f0;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh; /* Fill viewport height */
+  overflow-y: auto; /* Make it scrollable if needed */
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-decoration: none; /* Remove default link styling */
+  color: #333;
+}
+
+.menu-item:hover {
+  background-color: #ddd;
+}

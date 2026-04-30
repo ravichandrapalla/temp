@@ -1,0 +1,18 @@
+.stepper-left-aligned {
+  width: 100%;
+  margin-left: 0; /*Ensure it starts from the left*/
+  text-align: left; /*Ensure content is all left aligned */
+}
+
+.stepper-left-aligned .MuiStep-root:last-child {
+  text-align: right; /* Right-align the last step */
+}
+
+.stepper-left-aligned .MuiStepLabel-label {
+  display: inline; /*Ensure labels stay inline */
+  margin-right: 0; /*Remove right margin on all labels */
+}
+
+.stepper-left-aligned .MuiStep-root {
+  width: auto; /*Let the stepper auto size */
+}

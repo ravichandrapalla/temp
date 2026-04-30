@@ -1,0 +1,47 @@
+.pre-prod-container {
+  display: flex;
+  height: calc(100vh-60px);
+}
+
+.left-navbar {
+  width: 150px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  /* margin-right: 20px; */
+}
+
+.left-navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.left-navbar li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.left-navbar li:hover {
+  background-color: #ddd;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.igqa-tree {
+  list-style-type: none; /* Remove bullet points */
+  padding-left: 20px; /* Indent the first level */
+}
+
+.igqa-tree ul {
+  list-style-type: none;
+  padding-left: 20px;
+}
+
+.indent {
+  display: inline-block;
+  width: 20px; /* Or adjust to your desired indentation */
+}

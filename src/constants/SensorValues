@@ -1,0 +1,18 @@
+// VALUES FOR GETTING BUNDLE ID
+
+export const sensorValues = {
+  "UNIT-VVPAT": {
+    LED: "A",
+    "PCB-VVPAT-PLED": 1,
+    "PCB-VVPAT-DLED": 2,
+  },
+  SENSOR: {
+    SENSOR: "B",
+    "SENSOR-DET": 1,
+    "SENSOR-CS": 2,
+    "SENSOR-LS": 3,
+    "SENSOR-FS": 4,
+    "SENSOR-FRX": 5,
+    "SENSOR-FTX": 6,
+  },
+};

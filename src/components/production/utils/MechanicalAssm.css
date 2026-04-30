@@ -1,0 +1,51 @@
+.css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input {
+  box-sizing: border-box;
+  padding: "0";
+  margin: 0;
+}
+.css-113d811-MuiFormLabel-root-MuiInputLabel-root:focus {
+  font-size: 2px;
+  outline: none;
+  border: 0;
+}
+.MuiInputBase-input
+  MuiOutlinedInput-input
+  css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input:focus {
+  outline: none;
+  border: 0px;
+}
+input:focus,
+select:focus {
+  outline: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+.css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input {
+  margin: 0px;
+}
+.css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input {
+  height: 30px;
+}
+.css-19qnlrw-MuiFormLabel-root-MuiInputLabel-root {
+  line-height: 15px;
+  top: -8px;
+}
+
+.go-left {
+  transform: translateX(-20px);
+}
+.MuiPaper-root
+  MuiPaper-outlined
+  MuiPaper-rounded
+  MuiCard-root
+  css-196bwzp-MuiPaper-root-MuiCard-root {
+  width: "100%";
+}
+.MuiInputBase-root
+  MuiOutlinedInput-root
+  MuiInputBase-colorPrimary
+  MuiSelect-root
+  css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+  width: 100%;
+  margin-top: "16px";
+}

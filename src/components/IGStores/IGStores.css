@@ -1,0 +1,49 @@
+.ig-stores-container {
+    padding: 20px;
+  }
+  
+  .scan-area {
+    /* display: flex; */
+    width: auto;
+    margin-bottom: 20px;
+  }
+  
+  .scan-area input {
+    flex: 1;
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  /* .scan-area button {
+    width: auto;
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+  } */
+  
+  /* .scan-area button:hover {
+    background-color: #3e8e41;
+  } */
+  
+  .details-table {
+    border: 1px solid #ccc;
+    padding: 5px;
+  }
+  
+  .details-table h3 {
+    margin-top: 0;
+  }
+  
+  .details-table table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .details-table th, .details-table td {
+    border: 1px solid #ddd;
+    padding: 3px;
+    text-align: left;
+  }

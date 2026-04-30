@@ -1,0 +1,74 @@
+/* LoginComponent.css */
+
+/* Background and Layout */
+.container {
+  height: 50vh;
+  margin: auto;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+}
+
+.card {
+  margin-top: 9rem;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 30%;
+
+  /* max-width: 15rem; */
+}
+
+/* Heading */
+.card h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 0.5rem;
+}
+
+label {
+  display: block;
+  color: #4a5568;
+  font-size: 0.875rem;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.5);
+}
+
+button {
+  background-color: #3182ce;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  width: 100%;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: #2b6cb0;
+}
